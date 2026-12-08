@@ -6,7 +6,7 @@ This Julia package implements a Bayesian model for reconstructing transmission n
 2. Proposal ratio for θ, μ and the infection rate
 3. Initial `logPrior`
 4. New update for one infection time (`moveInfTime`)
-These updates do not change the model results, but they can improve MCMC convergence
+These updates do not change the model results, but they can improve MCMC convergence.
 
 ## Installation
 ### Local installation
