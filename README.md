@@ -1,5 +1,12 @@
-# Bayesian Estimation of Transmission NETworks (betnet v2.0)
+# Bayesian Estimation of Transmission NETworks (betnet v2.1)
 This Julia package implements a Bayesian model for reconstructing transmission networks in infectious diseases by integrating genomic and temporal data.
+
+## Updates
+1. Infector update (`moveInfector`)
+2. Proposal ratio for θ, μ and the infection rate
+3. Initial `logPrior`
+4. New update for one infection time (`moveInfTime`)
+These updates do not change the model results, but they can improve MCMC convergence
 
 ## Installation
 ### Local installation
@@ -55,8 +62,5 @@ To contribute to the package, fork the repository on GitHub, clone it and make m
 Xu, J., Hu, H., Ellison, G., Yu, L., Whalen, C.C., Liu, L. Bayesian estimation of transmission networks for infectious diseases. J. Math. Biol. 2025, 90(29) [DOI link](https://doi.org/10.1007/s00285-025-02193-1).
 
 Xu, J., Kim, J., Ji, P., Yu, L., Whalen, C.C., Liu, L. A Bayesian framework for the network analysis of transmission dynamics in infectious disease. J Mol Evol 2026. https://doi.org/10.1007/s00239-026-10303-w  
-
-
-
 
 
