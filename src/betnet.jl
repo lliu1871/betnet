@@ -114,5 +114,5 @@ module betnet
 
     export transNetworkInference
 
-    include("betnet2.0.jl")
+    include("betnet2.1.jl")
 end # module
